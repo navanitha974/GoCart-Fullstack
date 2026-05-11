@@ -1,0 +1,56 @@
+[
+  {
+    "product": "Acer Nitro V 15",
+    "file": "Acer Nitro V 15.jpg",
+    "url": "https://ik.imagekit.io/aqnzew3bo/products/laptops/Acer_Nitro_V_15",
+    "productToken": "Acer_Nitro_V_15"
+  },
+  {
+    "product": "ASUS ROG Zephyrus G14",
+    "file": "ASUS ROG Zephyrus G14.jpg",
+    "url": "https://ik.imagekit.io/aqnzew3bo/products/laptops/ASUS_ROG_Zephyrus_G14",
+    "productToken": "ASUS_ROG_Zephyrus_G14"
+  },
+  {
+    "product": "ASUS Vivobook 16X",
+    "file": "ASUS Vivobook 16X.jpg",
+    "url": "https://ik.imagekit.io/aqnzew3bo/products/laptops/ASUS_Vivobook_16X",
+    "productToken": "ASUS_Vivobook_16X"
+  },
+  {
+    "product": "Dell XPS 15",
+    "file": "Dell XPS 15.jpg",
+    "url": "https://ik.imagekit.io/aqnzew3bo/products/laptops/Dell_XPS_15",
+    "productToken": "Dell_XPS_15"
+  },
+  {
+    "product": "hp elitebook 840 g11",
+    "file": "hp elitebook 840 g11.jpg",
+    "url": "https://ik.imagekit.io/aqnzew3bo/products/laptops/hp_elitebook_840_g11",
+    "productToken": "hp_elitebook_840_g11"
+  },
+  {
+    "product": "HP Spectre x360 14",
+    "file": "HP Spectre x360 14.jpg",
+    "url": "https://ik.imagekit.io/aqnzew3bo/products/laptops/HP_Spectre_x360_14",
+    "productToken": "HP_Spectre_x360_14"
+  },
+  {
+    "product": "Lenovo IdeaPad Slim 5",
+    "file": "Lenovo IdeaPad Slim 5.jpg",
+    "url": "https://ik.imagekit.io/aqnzew3bo/products/laptops/Lenovo_IdeaPad_Slim_5",
+    "productToken": "Lenovo_IdeaPad_Slim_5"
+  },
+  {
+    "product": "Microsoft Surface Laptop 7",
+    "file": "Microsoft Surface Laptop 7.jpg",
+    "url": "https://ik.imagekit.io/aqnzew3bo/products/laptops/Microsoft_Surface_Laptop_7",
+    "productToken": "Microsoft_Surface_Laptop_7"
+  },
+  {
+    "product": "Samsung Galaxy Book4 Ultra",
+    "file": "Samsung Galaxy Book4 Ultra.jpg",
+    "url": "https://ik.imagekit.io/aqnzew3bo/products/laptops/Samsung_Galaxy_Book4_Ultra",
+    "productToken": "Samsung_Galaxy_Book4_Ultra"
+  }
+]
